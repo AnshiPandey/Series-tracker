@@ -1,0 +1,15 @@
+.maintitle{
+    text-align: center;
+    color: rgb(154, 215, 190);
+    font-size: 3rem;
+    font-family: poppins;
+    text-shadow: 15px;
+    text-shadow: 0 0 10px rgba(186, 207, 206, 0.863);
+}
+.errorMsg{
+    text-align: center;
+    color: rgb(246, 33, 33);
+    font-size: 1.8rem;
+    font-weight: 700;
+    font-family: monospace;
+}

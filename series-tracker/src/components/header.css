@@ -1,0 +1,18 @@
+.header{
+    background-color: rgba(20, 29, 59, 0.529);
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+}
+.headerList{
+    list-style: none;
+}
+.headerList a{
+    text-decoration: none;
+    color:rgb(184, 218, 213);
+    font-size: 1.3rem;
+    font-weight: 500;
+    padding-left: 15px;
+    font-family: khmer-mul;
+    text-shadow: 0 0 5px rgb(139, 209, 174)
+}

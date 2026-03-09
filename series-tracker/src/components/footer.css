@@ -1,0 +1,13 @@
+.footer {
+    background-color: rgba(98, 85, 136, 0.2);
+    color: rgb(228, 152, 152);
+    text-align: center;
+    margin-top: auto;
+}
+.footercontent{
+    padding: 0.5px 0;
+    font-family: roboto;
+    font-size: 1.7rem;
+    font-weight: 500;
+    text-shadow: 0 0 1px rgb(202, 173, 173)
+}

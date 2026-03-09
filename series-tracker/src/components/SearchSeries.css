@@ -1,0 +1,32 @@
+.search{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.inputTitle{
+    background-color: rgb(215, 199, 199);
+    margin-right: 20px;
+    font-size: 1.01rem;
+    padding:3px;
+    border: rgb(137, 138, 128) 3px solid;
+    border-radius: 5px;
+    color: rgb(81, 25, 25);
+}
+.searchBtn{
+    background-color: rgb(38, 38, 80);
+    color: rgb(192, 233, 230);
+    font-size: 1.01rem;
+    padding: 5px;
+    border: rgb(156, 201, 192) 3px solid;
+    border-radius: 5px;
+    font-weight: 600;
+}
+.searchBtn:hover{
+    cursor: pointer;
+    background-color: rgb(85, 188, 174);
+    color: rgb(54, 32, 72);
+    border: rgb(47, 30, 79) 3px solid;
+    font-size: 1.01rem;
+    border-radius: 5px;
+    font-weight: 600;
+}
